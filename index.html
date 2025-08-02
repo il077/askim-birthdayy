@@ -1,0 +1,50 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <title>İyi ki Doğdun Aşkım</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="hearts"></canvas>
+
+  <div class="container">
+    <div class="text-top">
+      <h1>İyi ki doğdun aşkım 💖<br><span class="subtext">Dilek tut ve tıkla!</span></h1>
+    </div>
+
+    <div id="cake-container" onclick="blowCandles()">
+      <div class="cake">
+        <div class="candles">
+          <div class="candle"><div class="flame"></div></div>
+          <div class="candle"><div class="flame"></div></div>
+        </div>
+        <div class="layer layer1"></div>
+        <div class="layer layer2"></div>
+      </div>
+    </div>
+
+    <div id="gift-box" class="hidden">
+      <div class="gift" onclick="showNote()">🎁</div>
+    </div>
+
+    <div id="note" class="hidden">
+      <p>
+        Aşkımmm, yeni yaşın sana sağlık, mutluluk, başarı getirsin.<br>
+        Her şey temiz ve güzel kalbin gibi olsun.<br>
+        Hayatıma girdiğin için çok şanslıyım.<br>
+        İyi ki seni tanıdım, iyi ki benimlesin 💖<br>
+        Nice mutlu yaşlarını kutlamak dileğiyle, bol bol öptüm seni 😘
+      </p>
+    </div>
+
+    <div id="surprise" class="hidden fade-in">
+      <img src="resized_image.jpg" alt="Biz" class="photo">
+      <h2>Seni çooook seviyorum ❤️</h2>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
